@@ -1,0 +1,329 @@
+<!doctype html>
+<html lang="en-AU" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cultural and everyday life · Spartan Society Lessons</title>
+<meta name="description" content="The Greek writers’ views of Sparta, art, architecture, Tyrtaeus and Alcman, leisure and marriage customs.">
+<meta name="robots" content="noindex, nofollow">
+<script>try{var t=localStorage.getItem("sparta-theme");if(t==="light"||t==="dark")document.documentElement.setAttribute("data-theme",t)}catch(e){}</script>
+<style>
+:root{--ground:#F2F4F6;--surface:#FFFFFF;--ink:#14171C;--slate:#4E5A66;--rule:#D5D9DE;
+  --deep:#7E1F2A;--bright:#C4303F;--tint:#FBE9EA;--on-deep:#FFFFFF;--lift:rgba(20,23,28,.10);color-scheme:light}
+:root[data-theme="dark"]{--ground:#0B1113;--surface:#151F22;--ink:#EDF3F4;--slate:#9BADB4;--rule:#2C3A3E;
+  --deep:#F2A7AF;--bright:#E0566A;--tint:#3A1A1E;--on-deep:#0B1113;--lift:rgba(0,0,0,.45);color-scheme:dark}
+:root{--disp:Grandview,"Segoe UI Variable Display","Segoe UI",-apple-system,BlinkMacSystemFont,"Helvetica Neue",Arial,sans-serif;
+  --ui:Aptos,"Segoe UI",-apple-system,BlinkMacSystemFont,"Helvetica Neue",Arial,sans-serif;
+  --mono:ui-monospace,"SF Mono","Cascadia Mono",Consolas,monospace}
+*,*::before,*::after{box-sizing:border-box}
+[hidden]{display:none!important}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+@media (min-width:1600px){html{font-size:125%}}  /* projector and large screens: everything scales up */
+@media (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+body{margin:0;background:var(--ground);color:var(--ink);font-family:var(--ui);font-size:1.0625rem;line-height:1.5;overflow-wrap:break-word}
+img{max-width:100%}
+a{color:var(--deep);text-underline-offset:.18em}
+:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+.wrap{width:100%;max-width:74rem;margin:0 auto;padding:0 16px}
+@media (min-width:640px){.wrap{padding:0 24px}}
+.vh{position:absolute!important;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);clip-path:inset(50%);white-space:nowrap;border:0}
+.skip{position:absolute;left:16px;top:-200px;z-index:10;background:var(--surface);color:var(--ink);border:2px solid var(--ink);border-radius:8px;padding:10px 16px;font-weight:700}
+.skip:focus{top:12px}
+.print-only{display:none}
+
+/* top bar: eyebrow or breadcrumb on the left, the light/dark button on the right */
+.top{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:4px 16px;padding:8px 0 2px}
+.crumbs ol{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;align-items:center;gap:0 10px;font-weight:700}
+.crumbs li{display:flex;align-items:center;gap:10px}
+.crumbs li+li::before{content:"›";color:var(--slate);font-weight:400}
+.crumbs a{display:inline-flex;align-items:center;min-height:44px;color:var(--ink)}
+.crumbs [aria-current]{color:var(--slate)}
+.theme{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 16px;border:1px solid var(--slate);border-radius:999px;background:var(--surface);color:var(--ink);font:inherit;font-size:.92rem;font-weight:700;cursor:pointer}
+.theme:hover{background:var(--tint)}
+.theme .state{font-weight:400;color:var(--slate)}
+
+/* shared type */
+.eyebrow{margin:0;font-weight:700;letter-spacing:.08em;text-transform:uppercase;font-size:.8rem;color:var(--deep)}
+h1{font-family:var(--disp);font-size:clamp(1.9rem,4.6vw,2.5rem);line-height:1.08;letter-spacing:-.015em;margin:.1em 0 .15em}
+.sec{font-family:var(--disp);font-size:1.3rem;line-height:1.2;margin:0 0 10px}
+.lead{margin:0;max-width:64rem;color:var(--slate);font-size:1.05rem}
+.label{margin:0 0 6px;font-size:.8rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--slate)}
+
+/* home page: search + continue side by side, then jump to lesson, then the tiles */
+.tools{display:grid;grid-template-columns:minmax(0,1fr);gap:10px;margin:12px 0 0}
+@media (min-width:900px){.tools{grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:end}}
+.find{display:flex;flex-wrap:wrap;align-items:center;gap:6px 12px}
+.find label{font-weight:700;font-size:1.05rem}
+.find input{flex:1 1 16rem;display:block;width:100%;min-height:46px;padding:8px 14px;font:inherit;font-size:1.05rem;color:var(--ink);background:var(--surface);border:2px solid var(--slate);border-radius:10px;-webkit-appearance:none;appearance:none}
+.find input::placeholder{color:var(--slate);opacity:1}
+.continue{display:flex;flex-wrap:wrap;align-items:center;gap:0 12px;padding:6px 16px;background:var(--surface);border:1px solid var(--rule);border-left:6px solid var(--bright);border-radius:12px}
+.continue p{margin:0;flex-basis:100%;padding-top:4px}
+.continue a{display:inline-flex;align-items:center;min-height:40px;font-weight:700;font-size:1.02rem}
+.continue .mode{color:var(--slate);font-size:.92rem}
+.status{margin:10px 0 0;color:var(--slate);font-size:.95rem}
+.status:empty{display:none}
+.results{margin-top:10px}
+.jump{margin:12px 0 0}
+.jump ol{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:6px}
+@media (min-width:1100px){.jump ol{gap:5px}}
+.jump a{display:flex;align-items:center;justify-content:center;width:2.6rem;height:2.6rem;border:2px solid var(--deep);border-radius:9px;background:var(--surface);color:var(--deep);font-weight:700;text-decoration:none}
+.jump a:hover{background:var(--tint);text-decoration:underline}
+@media (min-width:1100px){.jump a{width:2.05rem;height:2.05rem;font-size:.92rem}}
+.topics{margin:14px 0 0}
+.tiles{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:minmax(0,1fr);gap:10px}
+@media (min-width:640px){.tiles{grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}}
+@media (min-width:1100px){.tiles{grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}}
+.tiles>li{display:flex}
+.tile{display:grid;grid-template-columns:7.5rem minmax(0,1fr);width:100%;background:var(--surface);border:1px solid var(--rule);border-radius:12px;overflow:hidden;color:var(--ink);text-decoration:none;box-shadow:0 1px 2px var(--lift)}
+@media (min-width:640px){.tile{grid-template-columns:minmax(0,1fr);grid-template-rows:auto 1fr}}
+@media (prefers-reduced-motion:no-preference){.tile{transition:transform .15s ease,box-shadow .15s ease}.tile:hover{transform:translateY(-3px)}}
+.tile:hover{box-shadow:0 10px 24px var(--lift)}
+.tile:hover h3{text-decoration:underline;text-underline-offset:.15em}
+.ph{overflow:hidden;background:var(--tint);border-right:5px solid var(--bright)}
+@media (min-width:640px){.ph{aspect-ratio:3/1;border-right:0;border-bottom:5px solid var(--bright)}}
+.ph img{display:block;width:100%;height:100%;object-fit:cover}
+.tile .body{display:flex;flex-direction:column;justify-content:center;padding:8px 14px 10px}
+.tile h3{margin:.1em 0 0;font-family:var(--disp);font-size:1.08rem;line-height:1.2}
+.tile .eyebrow{font-size:.74rem}
+
+/* topic page */
+.banner{margin:2px 0 0;aspect-ratio:2/1;background:var(--tint);border-radius:12px;overflow:hidden;border-bottom:5px solid var(--bright)}
+@media (min-width:640px){.banner{aspect-ratio:4/1}}
+@media (min-width:1100px){.banner{aspect-ratio:7/1}}
+.banner img{display:block;width:100%;height:100%;object-fit:cover}
+.thead{padding:14px 0 0}
+.thead .summary{margin:0;max-width:52rem;font-size:1.1rem}
+.teach{margin:10px 0 0;background:var(--surface);border:1px solid var(--rule);border-radius:12px}
+.folds{margin:14px 0 0}
+.teach summary{display:flex;align-items:center;gap:10px;min-height:46px;padding:4px 16px;font-weight:700;cursor:pointer;list-style:none}
+.teach summary::-webkit-details-marker{display:none}
+.teach summary::before{content:"+";display:inline-flex;align-items:center;justify-content:center;flex:none;width:1.5em;height:1.5em;border:2px solid currentColor;border-radius:6px;line-height:1}
+.teach[open] summary::before{content:"−"}
+.keys{display:grid;grid-template-columns:repeat(auto-fill,minmax(13rem,1fr));gap:6px 18px;margin:0;padding:0 16px 16px;list-style:none;color:var(--slate);font-size:.95rem}
+.covers .head{margin:0;padding:0 16px 6px;color:var(--slate)}
+.covers .dps{margin:0;padding:2px 16px 4px 2.6em}
+.covers .dps li{margin:0 0 12px;padding-left:4px}
+.covers .dps p{margin:0}
+.covers .dl{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin-top:6px!important;color:var(--slate);font-size:.95rem}
+.covers .dl a{display:inline-flex;align-items:center;justify-content:center;min-width:2.75rem;min-height:2.75rem;padding:0 6px;border:2px solid var(--deep);border-radius:10px;background:var(--surface);color:var(--deep);font-weight:700;text-decoration:none}
+.covers .dl a:hover{background:var(--tint);text-decoration:underline}
+.covers .dl a.other{border-style:dashed}
+.covers .rev{margin:0;padding:0 16px 16px}
+kbd{font-family:var(--mono);font-size:.9em;font-weight:700;color:var(--ink);background:var(--ground);border:1px solid var(--rule);border-bottom-width:2px;border-radius:5px;padding:0 .4em}
+.lessons-sec{margin:20px 0 0}
+
+/* lesson rows (topic pages and search results) */
+.lessons{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:8px}
+.lesson{display:grid;grid-template-columns:3rem minmax(0,1fr);column-gap:14px;row-gap:2px;align-items:start;padding:12px 16px;background:var(--surface);border:1px solid var(--rule);border-radius:12px;scroll-margin-top:12px}
+.lesson:target{background:var(--tint);border-color:var(--deep);box-shadow:0 0 0 2px var(--deep)}
+.num{grid-row:1 / span 2;display:flex;align-items:center;justify-content:center;width:3rem;height:3rem;border-radius:10px;background:var(--deep);color:var(--on-deep);font-family:var(--disp);font-weight:700;font-size:1.2rem;line-height:1}
+.num.extra{background:var(--surface);color:var(--deep);border:2px solid var(--deep);font-family:var(--ui);font-size:.72rem;text-align:center}
+.lesson h3{grid-column:2;margin:0;padding-top:.1em;font-family:var(--disp);font-size:1.15rem;line-height:1.25}
+.lesson .d{grid-column:2;margin:2px 0 0;color:var(--slate);font-size:.93rem;line-height:1.45}
+.btns{grid-column:1 / -1;display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.btn{flex:1 1 9rem;display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:6px 18px;border:2px solid var(--deep);border-radius:999px;font-weight:700;line-height:1.2;text-align:center;text-decoration:none}
+.btn.present{background:var(--deep);color:var(--on-deep)}
+.btn.read{background:var(--surface);color:var(--deep)}
+.btn:hover{text-decoration:underline;text-underline-offset:.2em}
+@media (max-width:639px){.btn{padding:6px 10px}}
+@media (min-width:640px){.btns{grid-column:2}.btn{flex:0 0 auto}}
+@media (min-width:960px){.lesson{grid-template-columns:3rem minmax(0,1fr) auto}.btns{grid-column:3;grid-row:1 / span 2;align-self:center;margin:0;flex-wrap:nowrap}}
+
+/* previous / next topic */
+.pager{display:grid;grid-template-columns:minmax(0,1fr);gap:12px;margin:24px 0 0}
+@media (min-width:640px){.pager{grid-template-columns:repeat(2,minmax(0,1fr))}.pager .next{grid-column:2}}
+.pager a{display:flex;flex-direction:column;gap:2px;padding:12px 18px;background:var(--surface);border:1px solid var(--rule);border-radius:12px;color:var(--ink);text-decoration:none}
+.pager .prev{border-left:6px solid var(--bright)}
+.pager .next{border-right:6px solid var(--bright);text-align:right}
+.pager small{font-size:.8rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--slate)}
+.pager strong{font-family:var(--disp);font-size:1.12rem;line-height:1.25;color:var(--deep)}
+.pager a:hover strong{text-decoration:underline}
+
+footer{margin-top:36px;padding:16px 0 36px;border-top:1px solid var(--rule);color:var(--slate);font-size:.86rem}
+footer h2{margin:0 0 6px;font-size:.9rem;color:var(--ink)}
+footer ul{margin:0 0 14px;padding-left:1.1em}
+footer li{margin:0 0 4px}
+footer p{margin:0 0 .5em;max-width:60rem}
+footer a{color:inherit}
+
+/* printing a topic page: one clean list of its lessons */
+@media print{
+  @page{size:A4;margin:12mm 14mm}
+  html{font-size:9pt}
+  *{color:#000!important;background:transparent!important;box-shadow:none!important}
+  .skip,.top,.banner,.jump,.teach,.pager,.btns,.tools,.ph,.credits{display:none!important}
+  .print-only{display:block;margin:0 0 3mm;font-size:.95rem}
+  .wrap{max-width:none;padding:0}
+  h1{font-size:17pt;margin:0 0 1mm}
+  .lessons{gap:0}
+  .lesson{grid-template-columns:2.3rem minmax(0,1fr);padding:4px 0;border:0;border-bottom:1px solid #999;border-radius:0;break-inside:avoid}
+  .num{width:2rem;height:2rem;border:1.5px solid #000;font-size:11pt}
+  footer{margin-top:4mm;padding:2mm 0 0;font-size:7.5pt}
+  a{text-decoration:none}
+}
+.p-women img{object-position:50% 8%}
+</style>
+</head>
+<body>
+<a class="skip" href="#lessons">Skip to lessons</a>
+<main>
+  <div class="wrap">
+    <div class="top">
+      <nav class="crumbs" aria-label="Breadcrumb">
+        <ol>
+          <li><a href="./">All topics</a></li>
+          <li><span aria-current="page">Culture</span></li>
+        </ol>
+      </nav>
+      <button class="theme" id="theme" type="button" aria-pressed="false" hidden>Dark mode <span class="state" aria-hidden="true">Off</span></button>
+    </div>
+    <p class="print-only">Year 12 Ancient History · Spartan society · ccutter379.github.io/spartan-society-hsc/topic-culture.html</p>
+    <div class="banner p-culture"><img src="tiles/culture.jpg" srcset="tiles/culture-800.jpg 800w, tiles/culture.jpg 1600w" sizes="(min-width: 1200px) 1136px, 100vw" width="1600" height="800" alt="" decoding="async"></div>
+    <div class="thead">
+      <p class="eyebrow">Topic 7 of 8 · Lessons 19, 24–27</p>
+      <h1>Cultural and everyday life</h1>
+      <p class="summary">The Greek writers’ views of Sparta, art, architecture, Tyrtaeus and Alcman, leisure and marriage customs.</p>
+    </div>
+    <div class="folds">
+    <details class="teach covers" id="covers">
+      <summary>What this topic covers: the syllabus dot points, lesson by lesson</summary>
+      <p class="head">Cultural and everyday life, including:</p>
+      <ol class="dps">
+        <li>
+          <p>art: sculpture, painted vases, bone and ivory carving</p>
+          <p class="dl">Lessons <a class="other" href="topic-economy.html#lesson-16"><span class="vh">Lesson </span>16<span class="vh"> (in The economy)</span></a> <a href="#lesson-24"><span class="vh">Lesson </span>24</a></p>
+        </li>
+        <li>
+          <p>architecture: Amyklaion, Menelaion, the Sanctuary of Artemis Orthia</p>
+          <p class="dl">Lesson <a href="#lesson-25"><span class="vh">Lesson </span>25</a></p>
+        </li>
+        <li>
+          <p>writing and literature: Alcman and Tyrtaeus</p>
+          <p class="dl">Lessons <a class="other" href="topic-women.html#lesson-13"><span class="vh">Lesson </span>13<span class="vh"> (in Spartan women)</span></a> <a href="#lesson-26"><span class="vh">Lesson </span>26</a></p>
+        </li>
+        <li>
+          <p>Greek writers’ views of Sparta: Herodotus, Thucydides, Xenophon, Aristotle, Pausanias, Plutarch</p>
+          <p class="dl">Lessons <a class="other" href="topic-sources-and-land.html#lesson-1"><span class="vh">Lesson </span>1<span class="vh"> (in Sources and the land)</span></a> <a href="#lesson-19"><span class="vh">Lesson </span>19</a></p>
+        </li>
+        <li>
+          <p>leisure activities</p>
+          <p class="dl">Lesson <a href="#lesson-26"><span class="vh">Lesson </span>26</a></p>
+        </li>
+        <li>
+          <p>marriage customs</p>
+          <p class="dl">Lessons <a class="other" href="topic-women.html#lesson-14"><span class="vh">Lesson </span>14<span class="vh"> (in Spartan women)</span></a> <a href="#lesson-27"><span class="vh">Lesson </span>27</a></p>
+        </li>
+      </ol>
+      <p class="rev">A dashed box is a lesson in another topic that also teaches this dot point.</p>
+    </details>
+    <details class="teach">
+      <summary>For teachers: presenting a lesson</summary>
+      <ul class="keys">
+        <li><kbd>→</kbd> or <kbd>space</kbd> next step</li>
+        <li><kbd>←</kbd> back</li>
+        <li><kbd>R</kbd> read mode</li>
+        <li><kbd>K</kbd> timer</li>
+        <li><kbd>O</kbd> all slides</li>
+        <li><kbd>T</kbd> light / dark</li>
+        <li><kbd>L</kbd> colour legend</li>
+        <li><kbd>1</kbd>–<kbd>7</kbd> toggle a colour</li>
+      </ul>
+    </details>
+    </div>
+    <section class="lessons-sec" id="lessons" aria-labelledby="lessons-h">
+      <h2 class="vh" id="lessons-h">Lessons</h2>
+      <ol class="lessons">
+<!-- LESSON ROW START: Lesson 19 -->
+<li class="lesson" id="lesson-19">
+  <span class="num" aria-hidden="true">19</span>
+  <h3><span class="vh">Lesson 19: </span>The Greek writers’ views of Sparta</h3>
+  <p class="d">Xenophon, admirer and critic · Aristotle’s ‘single blow’ · Plutarch admits the doubts · reliable for what? · HSC 2024 Q11(b)</p>
+  <div class="btns">
+    <a class="btn present" href="lesson-19-greek-writers-views-of-sparta.html" data-n="19">Present<span class="vh"> Lesson 19</span></a>
+    <a class="btn read" href="lesson-19-greek-writers-views-of-sparta.html?read" data-n="19">Read the notes<span class="vh"> for Lesson 19</span></a>
+  </div>
+</li>
+<!-- LESSON ROW END: Lesson 19 -->
+<!-- LESSON ROW START: Lesson 24 -->
+<li class="lesson" id="lesson-24">
+  <span class="num" aria-hidden="true">24</span>
+  <h3><span class="vh">Lesson 24: </span>Cultural and everyday life I: art</h3>
+  <p class="d">Art in Archaic Sparta · an ivory goddess · painted vases · did Sparta turn austere? · HSC 2022 Q11(c)</p>
+  <div class="btns">
+    <a class="btn present" href="lesson-24-art-in-sparta.html" data-n="24">Present<span class="vh"> Lesson 24</span></a>
+    <a class="btn read" href="lesson-24-art-in-sparta.html?read" data-n="24">Read the notes<span class="vh"> for Lesson 24</span></a>
+  </div>
+</li>
+<!-- LESSON ROW END: Lesson 24 -->
+<!-- LESSON ROW START: Lesson 25 -->
+<li class="lesson" id="lesson-25">
+  <span class="num" aria-hidden="true">25</span>
+  <h3><span class="vh">Lesson 25: </span>Cultural and everyday life II: architecture</h3>
+  <p class="d">The Amyklaion · the Menelaion · the sanctuary of Artemis Orthia · what buildings reveal · HSC 2022 Q11(c)</p>
+  <div class="btns">
+    <a class="btn present" href="lesson-25-architecture-three-sanctuaries.html" data-n="25">Present<span class="vh"> Lesson 25</span></a>
+    <a class="btn read" href="lesson-25-architecture-three-sanctuaries.html?read" data-n="25">Read the notes<span class="vh"> for Lesson 25</span></a>
+  </div>
+</li>
+<!-- LESSON ROW END: Lesson 25 -->
+<!-- LESSON ROW START: Lesson 26 -->
+<li class="lesson" id="lesson-26">
+  <span class="num" aria-hidden="true">26</span>
+  <h3><span class="vh">Lesson 26: </span>Cultural and everyday life III: Tyrtaeus, Alcman and leisure</h3>
+  <p class="d">Two Spartan voices · what makes a man worth remembering · a dance for the Muse · the Damonon stele · leisure · HSC 2020 Q11(b)</p>
+  <div class="btns">
+    <a class="btn present" href="lesson-26-tyrtaeus-alcman-and-leisure.html" data-n="26">Present<span class="vh"> Lesson 26</span></a>
+    <a class="btn read" href="lesson-26-tyrtaeus-alcman-and-leisure.html?read" data-n="26">Read the notes<span class="vh"> for Lesson 26</span></a>
+  </div>
+</li>
+<!-- LESSON ROW END: Lesson 26 -->
+<!-- LESSON ROW START: Lesson 27 -->
+<li class="lesson" id="lesson-27">
+  <span class="num" aria-hidden="true">27</span>
+  <h3><span class="vh">Lesson 27: </span>Cultural and everyday life IV: marriage customs and the mirage</h3>
+  <p class="d">Bachelors, brides and a king without an heir · what the customs were for · marriage and the mirage</p>
+  <div class="btns">
+    <a class="btn present" href="lesson-27-marriage-customs-and-the-mirage.html" data-n="27">Present<span class="vh"> Lesson 27</span></a>
+    <a class="btn read" href="lesson-27-marriage-customs-and-the-mirage.html?read" data-n="27">Read the notes<span class="vh"> for Lesson 27</span></a>
+  </div>
+</li>
+<!-- LESSON ROW END: Lesson 27 -->
+      </ol>
+    </section>
+    <nav class="pager" aria-label="Other topics">
+    <a class="prev" href="topic-religion.html"><small><span aria-hidden="true">← </span>Previous topic</small><strong>Religion, death and burial</strong></a>
+    <a class="next" href="topic-leuctra-and-hsc.html"><small>Next topic<span aria-hidden="true"> →</span></small><strong>Leuctra and HSC practice</strong></a>
+    </nav>
+  </div>
+</main>
+<footer class="wrap">
+  <div class="credits">
+    <h2>Photo credit</h2>
+    <p>The Menelaion (sanctuary of Menelaus and Helen), Sparta, with Mount Taygetus behind. Photo (cropped): George E. Koronaios, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, <a href="https://commons.wikimedia.org/wiki/File:The_Menelaion_(Sanctuary_of_Menelaus_and_Helen)_in_Sparta.jpg">Wikimedia Commons</a>.</p>
+  </div>
+  <p>Ancient sources are quoted from the translations in M. G. L. Cooley (ed.), <i>Sparta</i>, LACTOR 21, 2nd edn (Cambridge University Press, 2023). HSC questions, marking criteria and sample answers © NSW Education Standards Authority. Textbook images are reproduced for teaching, with their source given under each one. Map coastline: Natural Earth (public domain).</p>
+  <p>Syllabus dot points: NSW Education Standards Authority (NESA), <i>Ancient History Stage 6 Syllabus</i> (2017), Option G.</p>
+</footer>
+<script>
+(function () {
+  var root = document.documentElement, btn = document.getElementById("theme");
+  function isDark() { return root.getAttribute("data-theme") === "dark"; }
+  function show() { var d = isDark(); btn.setAttribute("aria-pressed", d ? "true" : "false");
+    btn.querySelector(".state").textContent = d ? "On" : "Off"; }
+  function toggle() { var next = isDark() ? "light" : "dark"; root.setAttribute("data-theme", next);
+    try { localStorage.setItem("sparta-theme", next); } catch (e) {} if (btn) show(); }
+  if (btn) { btn.hidden = false; show(); btn.addEventListener("click", toggle); }
+  document.addEventListener("keydown", function (e) {
+    if ((e.key === "t" || e.key === "T") && !e.ctrlKey && !e.metaKey && !e.altKey && !e.repeat &&
+        !/^(INPUT|TEXTAREA|SELECT)$/.test(e.target.tagName) && !e.target.isContentEditable) toggle();
+  });
+  /* remember the last lesson opened from these pages, for "Continue where you left off" on the home page */
+  document.addEventListener("click", function (e) {
+    var a = e.target.closest ? e.target.closest("a[data-n]") : null; if (!a) return;
+    try { localStorage.setItem("sparta-last", JSON.stringify({ n: a.getAttribute("data-n"),
+      r: /\?read$/.test(a.getAttribute("href")) })); } catch (e) {}
+  });
+})();
+</script>
+</body>
+</html>
